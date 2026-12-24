@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Stream-STVSR"
+version = "0.1.0"
+description = "Stream-STVSR streaming video super-resolution and interpolation"
+requires-python = ">=3.10"
+license = {text = "CC-BY-NC-SA-4.0"}
+dependencies = [
+    "av",
+    "einops",
+    "imageio[ffmpeg]",
+    "numpy",
+    "Pillow",
+    "safetensors",
+    "torch>=2.6",
+    "tqdm",
+]
+
+[tool.setuptools.packages.find]
+include = ["stream_stvsr", "stream_stvsr.*"]
+
+[tool.setuptools.package-data]
+stream_stvsr = ["configs/*.json"]

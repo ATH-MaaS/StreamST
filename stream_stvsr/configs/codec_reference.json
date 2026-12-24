@@ -1,0 +1,23 @@
+{
+  "policy": "observations_reencoded_codec_iframe_v1",
+  "reference_selection": "codec_iframe",
+  "temporal_order": "temporal_subsample_then_reencode_then_detect_I_frames",
+  "encoding": {
+    "codec": "libx264",
+    "pix_fmt": "yuv444p",
+    "crf": 0,
+    "preset": "medium",
+    "gop_size": 250,
+    "min_keyint": 25,
+    "scenecut": 40
+  },
+  "spatial_resize": false,
+  "fps": "exact_source_FPS_divided_by_temporal_stride",
+  "picture_type": "I",
+  "minimum_reference_interval_input_frames": 4,
+  "thinning": "greedy_chronological",
+  "reference_generator": "StrSR_from_actual_decoded_LQ",
+  "reference_encoder": "inherit_selected_model_experiment",
+  "reference_KV_retention": "inherit_selected_model_experiment",
+  "fallback_to_first_frame": false
+}
